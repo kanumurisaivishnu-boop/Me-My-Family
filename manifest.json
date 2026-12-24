@@ -1,0 +1,17 @@
+{
+  "name": "LIFEBOOK — My Personal & Family Hub",
+  "short_name": "LIFEBOOK",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#06101e",
+  "theme_color": "#071426",
+  "description": "Personal goals, reminders, learning, family and money tracker",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
